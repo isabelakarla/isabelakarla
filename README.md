@@ -6,7 +6,7 @@
       <h3>⋆˚꩜ sobre mim :)</h3>
       ꩜ Pessoa Tutora de Tecnologia no <b>CESAR - projeto Florescendo Talentos</b>, ensinando e apoiando estudantes em projetos web e lógica de programação.<br/>
       ꩜ Estudante de Análise e Desenvolvimento de Sistemas na <b>CESAR School</b> (via <b>Embarque Digital</b>).<br/>
-      ꩜ Desenvolvendo aplicações com <b>Java</b>, <b>Spring Boot</b>, <b>Python</b>, <b>JavaScript</b> e <b>TypeScript</b>, com foco em arquitetura, testes e infraestrutura.<br/>
+      ꩜ Desenvolvendo aplicações com <b>C</b>, <b>Java</b>, <b>Spring Boot</b>, <b>Python</b>, <b>JavaScript</b> e <b>TypeScript</b>, com foco em arquitetura, testes e infraestrutura.<br/>
       ꩜ Experiência prática com <b>SQL</b>, bancos de dados relacionais, <b>Excel</b> e <b>Power BI</b> em análise de dados e indicadores.<br/>
       ꩜ Uso prático e consciente de <b>IA Generativa e Engenharia de Prompt</b> para apoio ao desenvolvimento, produtividade e resolução de problemas.<br/>
       ꩜ Vivência em comunicação, metodologias ágeis e trabalho colaborativo em equipe.
@@ -42,7 +42,7 @@
 
 ## ⋆˚꩜ tecnologias e ferramentas!
 
-<div align="left">
+<div align="center">
   <img alt="JavaScript" height="28" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img alt="TypeScript" height="28" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img alt="Java" height="28" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
