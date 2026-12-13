@@ -1,8 +1,24 @@
 <h1 align="center"> bela ☆ </h1>
 
-<img align='right' width='280' src='./assets/cachorrinho.jpg' alt='Isabela Karla'/>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ 　　　　　　　　⠀⠀⠀⠀⠀⠀⠀
+<img align="right" width="260" src="./assets/cachorrinho.jpg" alt="Isabela Karla"/>
 
-<div align="center">
+## ⋆˚꩜ sobre mim
+
+- 𖦹 Pessoa Tutora de Tecnologia no **CESAR**, apoiando estudantes em projetos web e lógica de programação.
+- 𖦹 Estudante de Análise e Desenvolvimento de Sistemas no **CESAR School** (via **Embarque Digital**).
+- 𖦹 Desenvolvendo aplicações com **Java**, **Spring Boot**, **Python**, **JavaScript** e **TypeScript**, com foco em arquitetura, testes e infraestrutura.
+- 𖦹 Experiência prática com **SQL**, bancos de dados relacionais, **Excel** e **Power BI** em análise de dados e indicadores.
+- 𖦹 Uso prático e consciente de **IA Generativa e Engenharia de Prompt** para apoio ao desenvolvimento, produtividade e resolução de problemas.
+- 𖦹 Vivência em comunicação, metodologias ágeis e trabalho colaborativo em equipe.
+
+
+
+.　　　　　　　　　　⠀⠀⠀✦ ⠀ ⠀　　　　　　　　　　　　　　⠀⠀⠀⠀⠀* ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀✦⠀⠀⠀
+
+⠀.　　　　　　　　　　　　　.　　　ﾟ .　　　　　　　　　　　　　. 　　　　　　　　　　　　　　　✦ 　　　　　,　　　　　　　. ⠀
+
+
+  <div align="center">
 
   <a href="https://github.com/isabelakarla">
     <img height="180em"
@@ -18,22 +34,9 @@
 
 </div>
 
-.　　　　　　　　　　⠀⠀⠀✦ ⠀ ⠀　　　　　　　　　　　　　　⠀⠀⠀⠀⠀* ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀✦⠀⠀⠀
-
-⠀.　　　　　　　　　　　　　.　　　ﾟ .　　　　　　　　　　　　　. 　　　　　　　　　　　　　　　✦ 　　　　　,　　　　　　　. ⠀
-
-## ⋆˚꩜｡ּ sobre mim
-
-- 𖦹 Pessoa Tutora de Tecnologia no **CESAR**, apoiando estudantes em projetos web e lógica de programação.
-- 𖦹 Estudante de Análise e Desenvolvimento de Sistemas no **CESAR School** (via **Embarque Digital**).
-- 𖦹 Desenvolvendo aplicações com **Java**, **Spring Boot**, **Python**, **JavaScript** e **TypeScript**, com foco em arquitetura, testes e infraestrutura.
-- 𖦹 Experiência prática com **SQL**, bancos de dados relacionais, **Excel** e **Power BI** em análise de dados e indicadores.
-- 𖦹 Uso prático e consciente de **IA Generativa e Engenharia de Prompt** para apoio ao desenvolvimento, produtividade e resolução de problemas.
-- 𖦹 Vivência em comunicação, metodologias ágeis e trabalho colaborativo em equipe.
-
 ---
 
-## ⋆˚꩜｡ּ tecnologias e ferramentas
+## ⋆˚꩜ tecnologias e ferramentas
 
 <div align="left">
   <img alt="JavaScript" height="28" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
@@ -54,13 +57,14 @@
 <br clear="right"/>
 
 ---
+## ⋆˚꩜｡ּ projetos-destaque!
 
 | | |
 | :--- | :--- |
 | **🩸 Código Vermelho** | **🐾 Bicho Vacinado** |
 | Inteligência logística na gestão e distribuição de hemocomponentes, com redistribuição preventiva, FEFO, concorrência e 166 testes automatizados. | Plataforma web colaborativa para gestão de pets, controle de vacinas e localização de postos de vacinação com modelagem em POO. |
 | **Stack:** `Java 17` • `Spring Boot` • `PostgreSQL` • `Docker` • `React` | **Stack:** `Java` • `Spring Boot` • `React` • `Next.js` • `POO` |
-| **💻 Embarque Digital & CESAR** | **📊 People Analytics & Dados** |
+| ** Embarque Digital & CESAR** | ** People Analytics & Dados** |
 | Resolução de desafios corporativos no Porto Digital (SJCC, Globo e CESAR) e tutoria de lógica e desenvolvimento web no Projeto Florescendo Talentos. | Análise de indicadores operacionais e de gestão, modelagem de dados e automação de relatórios para tomada de decisão. |
 | **Stack:** `Java` • `Python` • `JavaScript` • `Git` • `Scrum` | **Stack:** `SQL` • `Power BI` • `Excel` • `ServiceNow` |
 
@@ -77,8 +81,6 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </div>
-
-##⋆˚꩜｡ּ  minhas contribuições
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isabelakarla/isabelakarla/output/github-contribution-grid-snake-dark.svg" />
