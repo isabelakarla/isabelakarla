@@ -3,7 +3,7 @@
 <table border="0" cellpadding="0" cellspacing="0">
   <tr>
     <td valign="middle" width="65%">
-      <h3>*°꩜·sobre mim :)</h3>
+      <h3>⋆˚꩜ sobre mim :)</h3>
       ꩜ Pessoa Tutora de Tecnologia no <b>CESAR - projeto Florescendo Talentos</b>, ensinando e apoiando estudantes em projetos web e lógica de programação.<br/>
       ꩜ Estudante de Análise e Desenvolvimento de Sistemas na <b>CESAR School</b> (via <b>Embarque Digital</b>).<br/>
       ꩜ Desenvolvendo aplicações com <b>Java</b>, <b>Spring Boot</b>, <b>Python</b>, <b>JavaScript</b> e <b>TypeScript</b>, com foco em arquitetura, testes e infraestrutura.<br/>
