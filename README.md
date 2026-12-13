@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td valign="top" width="65%">
-      <h3>*°꩜ sobre mim</h3>
+      <h3>⋆˚꩜ sobre mim :) </h3>
       <ul>
         <li>꩜ Pessoa Tutora de Tecnologia no <b>CESAR</b>, apoiando estudantes em projetos web e lógica de programação.</li>
         <li>꩜ Estudante de Análise e Desenvolvimento de Sistemas no <b>CESAR School</b> (via <b>Embarque Digital</b>).</li>
@@ -44,7 +44,7 @@
 
 ---
 
-## ⋆˚꩜ tecnologias e ferramentas
+## ⋆˚꩜ tecnologias e ferramentas!
 
 <div align="left">
   <img alt="JavaScript" height="28" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
@@ -65,7 +65,7 @@
 <br clear="right"/>
 
 ---
-## ⋆˚꩜｡ּ projetos-destaque!
+## ⋆˚꩜ projetos-destaque!
 
 | | |
 | :--- | :--- |
