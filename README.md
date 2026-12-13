@@ -1,10 +1,15 @@
-# Oiê, me chamo Bela! 👋
+<h1 align="center"> Bela ☆ </h1>
+.　　　　　　　　　　⠀⠀⠀✦ ⠀ ⠀　　　　　　　　　　　　　　⠀⠀⠀⠀⠀* ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀✦⠀⠀⠀
 
-Bem-vinda ao meu perfil! Sou estudante de tecnologia em constante evolução, unindo desenvolvimento de software, dados e comunicação para transformar ideias em soluções reais. 🚀
+⠀.　　　　　　　　　　　　　.　　　ﾟ .　　　　　　　　　　　　　. 　　　　　　　　　　　　　　　✦ 　　　　　,　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ 　　　　　　　　⠀⠀⠀⠀⠀⠀⠀
 
-🎓 Cursando **Análise e Desenvolvimento de Sistemas no CESAR School (Embarque Digital)** e **Estudos de Mídia na UFPE**.
+<img align="right" width="280" src=""C:\Users\ikas2_cesar\Pictures\cachorrinho.jpg"" alt="Isabela Karla"/>
 
-👩‍🏫 Atualmente, atuo como **Pessoa Tutora de Tecnologia no CESAR (Projeto Florescendo Talentos)** e **Residente Tecnológica no Porto Digital**, além de ter experiência em **People Analytics, dados (SQL/Power BI) e comunicação**.
+Bem-vindo ao meu perfil! 
+
+🎓 Cursando **Análise e Desenvolvimento de Sistemas no CESAR School (Embarque Digital)**.
+
+👩‍🏫 Atualmente, atuando como **Pessoa Tutora de Tecnologia no CESAR (Projeto Florescendo Talentos)** e **Residente Tecnológica no Porto Digital**, além de ter experiência em **People Analytics, dados (SQL/Power BI) e comunicação**.
 
 <div align="center">
 
@@ -26,8 +31,8 @@ Bem-vinda ao meu perfil! Sou estudante de tecnologia em constante evolução, un
 
 ## 👩‍💻 Sobre mim
 
-- 🎓 Estudante de Análise e Desenvolvimento de Sistemas no **CESAR School** (via **Embarque Digital**) e de **Estudos de Mídia na UFPE**.
 - 👩‍🏫 Pessoa Tutora de Tecnologia no **CESAR**, apoiando estudantes em projetos web e lógica de programação.
+- 🎓 Estudante de Análise e Desenvolvimento de Sistemas no **CESAR School** (via **Embarque Digital**).
 - 💻 Desenvolvendo aplicações com **Java**, **Spring Boot**, **Python**, **JavaScript** e **TypeScript**, com foco em arquitetura, testes e infraestrutura.
 - 🗄️ Experiência prática com **SQL**, bancos de dados relacionais, **Excel** e **Power BI** em análise de dados e indicadores.
 - 🤖 Uso prático e consciente de **IA Generativa e Engenharia de Prompt** para apoio ao desenvolvimento, produtividade e resolução de problemas.
@@ -37,68 +42,40 @@ Bem-vinda ao meu perfil! Sou estudante de tecnologia em constante evolução, un
 
 ## 🛠️ Tecnologias e Ferramentas
 
-### 💻 Desenvolvimento e Backend
-
 <div align="left">
-  <img alt="Java" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"/>
-  <img alt="Spring Boot" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg"/>
-  <img alt="Python" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"/>
-  <img alt="JavaScript" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"/>
-  <img alt="TypeScript" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg"/>
+  <img alt="JavaScript" height="28" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img alt="TypeScript" height="28" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img alt="Java" height="28" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img alt="Spring" height="28" src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
+  <img alt="Python" height="28" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img alt="React" height="28" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img alt="HTML5" height="28" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img alt="CSS3" height="28" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img alt="PostgreSQL" height="28" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img alt="Power BI" height="28" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img alt="Git" height="28" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img alt="GitHub" height="28" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img alt="Docker" height="28" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
 </div>
 
-### 🌐 Frontend
-
-<div align="left">
-  <img alt="HTML5" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"/>
-  <img alt="CSS3" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg"/>
-  <img alt="React" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg"/>
-</div>
-
-### 📊 Dados e Business Intelligence
-
-<div align="left">
-  <img alt="PostgreSQL" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg"/>
-  <img alt="Power BI" height="35" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img alt="Excel" height="35" src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-</div>
-
-### ⚙️ Ferramentas e Plataformas
-
-<div align="left">
-  <img alt="Git" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg"/>
-  <img alt="GitHub" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg"/>
-  <img alt="VS Code" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg"/>
-  <img alt="Linux" height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg"/>
-</div>
+<br clear="right"/>
 
 ---
 
-## 🚀 Projetos
+## Projetos-destaque
 
 Gosto de desenvolver projetos que unem lógica, organização de dados e impacto prático, explorando desenvolvimento backend, qualidade de software, infraestrutura e trabalho em equipe.
 
-- 🩸 **Código Vermelho — Inteligência Logística na Gestão de Hemocomponentes**
+## 📌 Projetos em Destaque
 
-  Atuação como *Software Infrastructure Engineer* em aplicação web com **Java 17, Spring Boot, PostgreSQL, React, TypeScript, Docker e GitHub Actions**, envolvendo lógica de redistribuição, concorrência/multithreading e testes automatizados.
-
-- 🐾 **Bicho Vacinado — Gestão e Cartão de Vacinação Pet**
-
-  Projeto colaborativo em equipe para cadastro de pets, controle de vacinas e visualização de postos de vacinação, com modelagem em POO, histórias de usuário e prototipação.
-
-- 💡 **Outros projetos e colaborações acadêmicas**
-
-  Experimentos, desafios do Embarque Digital (Porto Digital) e projetos práticos envolvendo programação, dados, documentação e desenvolvimento web.
-
-🔎 Confira todos os meus repositórios: [github.com/isabelakarla](https://github.com/isabelakarla?tab=repositories)
-
----
-
-## 📈 Minha evolução
-
-Acredito que aprender tecnologia fica muito mais sólido quando unimos prática, curiosidade e troca em equipe. Sigo aprofundando minha base em desenvolvimento backend, bancos de dados, arquitetura e engenharia de software, conectando tecnologia e comunicação para construir soluções bem estruturadas.
-
----
+| | |
+| :--- | :--- |
+| **🩸 Código Vermelho** | **🐾 Bicho Vacinado** |
+| Inteligência logística na gestão e distribuição de hemocomponentes, com redistribuição preventiva, FEFO, concorrência e 166 testes automatizados. | Plataforma web colaborativa para gestão de pets, controle de vacinas e localização de postos de vacinação com modelagem em POO. |
+| **Stack:** `Java 17` • `Spring Boot` • `PostgreSQL` • `Docker` • `React` | **Stack:** `Java` • `Spring Boot` • `React` • `Next.js` • `POO` |
+| **💻 Embarque Digital & CESAR** | **📊 People Analytics & Dados** |
+| Resolução de desafios corporativos no Porto Digital (SJCC, Globo e CESAR) e tutoria de lógica e desenvolvimento web no Projeto Florescendo Talentos. | Análise de indicadores operacionais e de gestão, modelagem de dados e automação de relatórios para tomada de decisão. |
+| **Stack:** `Java` • `Python` • `JavaScript` • `Git` • `Scrum` | **Stack:** `SQL` • `Power BI` • `Excel` • `ServiceNow` |
 
 ## 🤝 Conecte-se comigo!
 
