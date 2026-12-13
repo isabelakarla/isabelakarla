@@ -1,16 +1,20 @@
-<h1 align="center"> bela ☆ </h1>
+<div align="center">
+  <b>
+    <font size="6">bela ☆</font>
+  </b>
+</div>
 
 <table>
   <tr>
     <td valign="top" width="65%">
-      <h3>*°🌀·sobre mim</h3>
+      <h3>*°꩜·sobre mim</h3>
       <ul>
-        <li>🌀 Pessoa Tutora de Tecnologia no <b>CESAR</b>, apoiando estudantes em projetos web e lógica de programação.</li>
-        <li>🌀 Estudante de Análise e Desenvolvimento de Sistemas no <b>CESAR School</b> (via <b>Embarque Digital</b>).</li>
-        <li>🌀 Desenvolvendo aplicações com <b>Java</b>, <b>Spring Boot</b>, <b>Python</b>, <b>JavaScript</b> e <b>TypeScript</b>, com foco em arquitetura, testes e infraestrutura.</li>
-        <li>🌀 Experiência prática com <b>SQL</b>, bancos de dados relacionais, <b>Excel</b> e <b>Power BI</b> em análise de dados e indicadores.</li>
-        <li>🌀 Uso prático e consciente de <b>IA Generativa e Engenharia de Prompt</b> para apoio ao desenvolvimento, produtividade e resolução de problemas.</li>
-        <li>🌀 Vivência em comunicação, metodologias ágeis e trabalho colaborativo em equipe.</li>
+        <li>꩜ Pessoa Tutora de Tecnologia no <b>CESAR</b>, apoiando estudantes em projetos web e lógica de programação.</li>
+        <li>꩜ Estudante de Análise e Desenvolvimento de Sistemas no <b>CESAR School</b> (via <b>Embarque Digital</b>).</li>
+        <li>꩜ Desenvolvendo aplicações com <b>Java</b>, <b>Spring Boot</b>, <b>Python</b>, <b>JavaScript</b> e <b>TypeScript</b>, com foco em arquitetura, testes e infraestrutura.</li>
+        <li>꩜ Experiência prática com <b>SQL</b>, bancos de dados relacionais, <b>Excel</b> e <b>Power BI</b> em análise de dados e indicadores.</li>
+        <li>꩜ Uso prático e consciente de <b>IA Generativa e Engenharia de Prompt</b> para apoio ao desenvolvimento, produtividade e resolução de problemas.</li>
+        <li>꩜ Vivência em comunicação, metodologias ágeis e trabalho colaborativo em equipe.</li>
       </ul>
     </td>
     <td valign="middle" align="center" width="35%">
@@ -76,7 +80,7 @@
 | Resolução de desafios corporativos no Porto Digital (SJCC, Globo e CESAR) e tutoria de lógica e desenvolvimento web no Projeto Florescendo Talentos. | Análise de indicadores operacionais e de gestão, modelagem de dados e automação de relatórios para tomada de decisão. |
 | **Stack:** `Java` • `Python` • `JavaScript` • `Git` • `Scrum` | **Stack:** `SQL` • `Power BI` • `Excel` • `ServiceNow` |
 
-## ⋆˚꩜｡ּ conecte-se comigo!
+## ⋆˚꩜ conecte-se comigo!
 
 <div align="center">
   <a href="mailto:isabelakarla0808@gmail.com">
