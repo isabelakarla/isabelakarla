@@ -1,15 +1,23 @@
 <h1 align="center"> bela ☆ </h1>
 
-<img align="right" width="260" src="./assets/cachorrinho.jpg" alt="Isabela Karla"/>
-
-## ⋆˚꩜ sobre mim
-
-- 𖦹 Pessoa Tutora de Tecnologia no **CESAR**, apoiando estudantes em projetos web e lógica de programação.
-- 𖦹 Estudante de Análise e Desenvolvimento de Sistemas no **CESAR School** (via **Embarque Digital**).
-- 𖦹 Desenvolvendo aplicações com **Java**, **Spring Boot**, **Python**, **JavaScript** e **TypeScript**, com foco em arquitetura, testes e infraestrutura.
-- 𖦹 Experiência prática com **SQL**, bancos de dados relacionais, **Excel** e **Power BI** em análise de dados e indicadores.
-- 𖦹 Uso prático e consciente de **IA Generativa e Engenharia de Prompt** para apoio ao desenvolvimento, produtividade e resolução de problemas.
-- 𖦹 Vivência em comunicação, metodologias ágeis e trabalho colaborativo em equipe.
+<table>
+  <tr>
+    <td valign="top" width="65%">
+      <h3>*°🌀·sobre mim</h3>
+      <ul>
+        <li>🌀 Pessoa Tutora de Tecnologia no <b>CESAR</b>, apoiando estudantes em projetos web e lógica de programação.</li>
+        <li>🌀 Estudante de Análise e Desenvolvimento de Sistemas no <b>CESAR School</b> (via <b>Embarque Digital</b>).</li>
+        <li>🌀 Desenvolvendo aplicações com <b>Java</b>, <b>Spring Boot</b>, <b>Python</b>, <b>JavaScript</b> e <b>TypeScript</b>, com foco em arquitetura, testes e infraestrutura.</li>
+        <li>🌀 Experiência prática com <b>SQL</b>, bancos de dados relacionais, <b>Excel</b> e <b>Power BI</b> em análise de dados e indicadores.</li>
+        <li>🌀 Uso prático e consciente de <b>IA Generativa e Engenharia de Prompt</b> para apoio ao desenvolvimento, produtividade e resolução de problemas.</li>
+        <li>🌀 Vivência em comunicação, metodologias ágeis e trabalho colaborativo em equipe.</li>
+      </ul>
+    </td>
+    <td valign="middle" align="center" width="35%">
+      <img align="right" width="260" src="./assets/cachorrinho.jpg" alt="Isabela Karla"/>
+    </td>
+  </tr>
+</table>
 
 
 
