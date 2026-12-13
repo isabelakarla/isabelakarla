@@ -1,13 +1,9 @@
-<div align="center">
-  <b>
-    <font size="6">bela ☆</font>
-  </b>
-</div>
+<h1 align="center">bela ☆</h1>
 
 <table>
   <tr>
     <td valign="top" width="65%">
-      <h3>*°꩜·sobre mim</h3>
+      <h3>*°꩜ sobre mim</h3>
       <ul>
         <li>꩜ Pessoa Tutora de Tecnologia no <b>CESAR</b>, apoiando estudantes em projetos web e lógica de programação.</li>
         <li>꩜ Estudante de Análise e Desenvolvimento de Sistemas no <b>CESAR School</b> (via <b>Embarque Digital</b>).</li>
