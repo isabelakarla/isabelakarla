@@ -68,7 +68,7 @@
 | **🩸 Código Vermelho** | **🐾 Bicho Vacinado** |
 | Inteligência logística na gestão e distribuição de hemocomponentes, com redistribuição preventiva, FEFO, concorrência e 166 testes automatizados. | Plataforma web colaborativa para gestão de pets, controle de vacinas e localização de postos de vacinação com modelagem em POO. |
 | **Stack:** `Java 17` • `Spring Boot` • `PostgreSQL` • `Docker` • `React` | **Stack:** `Java` • `Spring Boot` • `React` • `Next.js` • `POO` |
-| ** Embarque Digital & CESAR** | ** People Analytics & Dados** |
+| *Embarque Digital & CESAR* | *People Analytics & Dados* |
 | Resolução de desafios corporativos no Porto Digital (SJCC, Globo e CESAR) e tutoria de lógica e desenvolvimento web no Projeto Florescendo Talentos. | Análise de indicadores operacionais e de gestão, modelagem de dados e automação de relatórios para tomada de decisão. |
 | **Stack:** `Java` • `Python` • `JavaScript` • `Git` • `Scrum` | **Stack:** `SQL` • `Power BI` • `Excel` • `ServiceNow` |
 
