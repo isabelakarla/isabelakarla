@@ -1,18 +1,21 @@
 <h1 align="center">bela ☆</h1>
 
-<img align="right" width="230" src="./assets/cachorrinho.jpg" alt="Cachorrinho no notebook"/>
-
-### *°꩜·sobre mim :)
-
-꩜ Pessoa Tutora de Tecnologia no **CESAR - projeto Florescendo Talentos**, ensinando e apoiando estudantes em projetos web e lógica de programação.<br/>
-꩜ Estudante de Análise e Desenvolvimento de Sistemas na **CESAR School** (via **Embarque Digital**).<br/>
-꩜ Desenvolvendo aplicações com **Java**, **Spring Boot**, **Python**, **JavaScript** e **TypeScript**, com foco em arquitetura, testes e infraestrutura.<br/>
-꩜ Experiência prática com **SQL**, bancos de dados relacionais, **Excel** e **Power BI** em análise de dados e indicadores.<br/>
-꩜ Uso prático e consciente de **IA Generativa e Engenharia de Prompt** para apoio ao desenvolvimento, produtividade e resolução de problemas.<br/>
-꩜ Vivência em comunicação, metodologias ágeis e trabalho colaborativo em equipe.
-
-<br clear="right"/>
-
+<table border="0" cellpadding="0" cellspacing="0">
+  <tr>
+    <td valign="middle" width="65%">
+      <h3>*°꩜·sobre mim :)</h3>
+      ꩜ Pessoa Tutora de Tecnologia no <b>CESAR - projeto Florescendo Talentos</b>, ensinando e apoiando estudantes em projetos web e lógica de programação.<br/>
+      ꩜ Estudante de Análise e Desenvolvimento de Sistemas na <b>CESAR School</b> (via <b>Embarque Digital</b>).<br/>
+      ꩜ Desenvolvendo aplicações com <b>Java</b>, <b>Spring Boot</b>, <b>Python</b>, <b>JavaScript</b> e <b>TypeScript</b>, com foco em arquitetura, testes e infraestrutura.<br/>
+      ꩜ Experiência prática com <b>SQL</b>, bancos de dados relacionais, <b>Excel</b> e <b>Power BI</b> em análise de dados e indicadores.<br/>
+      ꩜ Uso prático e consciente de <b>IA Generativa e Engenharia de Prompt</b> para apoio ao desenvolvimento, produtividade e resolução de problemas.<br/>
+      ꩜ Vivência em comunicação, metodologias ágeis e trabalho colaborativo em equipe.
+    </td>
+    <td valign="middle" align="center" width="35%">
+      <img src="./assets/cachorrinho.jpg" width="210" alt="Cachorrinho no notebook"/>
+    </td>
+  </tr>
+</table>
 
 .　　　　　　　　　　⠀⠀⠀✦ ⠀ ⠀　　　　　　　　　　　　　　⠀⠀⠀⠀⠀* ⠀⠀⠀.　　　　　　　　　　. ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀✦⠀⠀⠀
 
